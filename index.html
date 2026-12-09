@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ekstrakurikuler SMP CQ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f4ee;--card:#fff;--ink:#1c2b24;--mute:#5d6b64;--brand:#0f5c45;--brand-ink:#fff;--gold:#c9962b;--line:#e2ded2;--soft:#e8f2ec;--warn:#fff4dc;--warn-ink:#7a5410;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a16;--card:#1a2620;--ink:#eaf1ed;--mute:#9fb0a7;--brand:#3fb68b;--brand-ink:#06251a;--gold:#e0b04a;--line:#2b3a33;--soft:#20332a;--warn:#33290f;--warn-ink:#f0cf86;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111a16;--card:#1a2620;--ink:#eaf1ed;--mute:#9fb0a7;--brand:#3fb68b;--brand-ink:#06251a;--gold:#e0b04a;--line:#2b3a33;--soft:#20332a;--warn:#33290f;--warn-ink:#f0cf86;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#0f5c45,#0a3d2e);color:#fff;padding:28px 20px 22px;text-align:center}
+header small{letter-spacing:.14em;text-transform:uppercase;color:#f0d28a;font-size:12px}
+header h1{margin:6px 0 4px;font-size:clamp(24px,5vw,34px);font-family:Georgia,"Times New Roman",serif}
+header p{margin:0;opacity:.88;font-size:15px}
+nav{display:flex;gap:6px;justify-content:center;padding:10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav button{flex:1;max-width:220px;padding:11px 8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+main{max-width:980px;margin:0 auto;padding:18px 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 2px;font-size:18px}
+.ico{font-size:26px}
+.tag{display:inline-block;background:var(--soft);color:var(--brand);border-radius:99px;padding:1px 10px;font-size:12px;font-weight:600}
+.row{display:flex;gap:8px;font-size:14px;margin-top:8px}
+.row b{min-width:58px;color:var(--mute);font-weight:600}
+.price{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-weight:700;color:var(--brand)}
+.price span{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.intro{background:var(--soft);border-radius:12px;padding:12px 14px;margin-bottom:14px;font-size:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;max-width:680px;margin:0 auto}
+label,.lbl{display:block;font-weight:600;font-size:14px;margin:14px 0 5px}
+input[type=text],input[type=tel],select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+.seg{display:flex;gap:8px}
+.seg label{flex:1;margin:0;font-weight:500}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;padding:10px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--bg)}
+.seg input:checked+span{background:var(--brand);color:var(--brand-ink);border-color:var(--brand);font-weight:700}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;margin:0;font-weight:500;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer}
+.opt input{margin-top:5px;accent-color:var(--brand)}
+.opt small{display:block;color:var(--mute);font-size:12.5px}
+.opt.off{opacity:.45;cursor:not-allowed}
+.btn{display:inline-block;width:100%;padding:13px;border:0;border-radius:10px;background:var(--brand);color:var(--brand-ink);font:700 16px inherit;font-family:inherit;cursor:pointer;margin-top:18px;text-align:center;text-decoration:none}
+.btn.wa{background:#1fa855;color:#fff;margin-top:10px}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.err{color:#b3261e;font-size:13px;margin-top:4px;min-height:1em}
+.note{background:var(--warn);color:var(--warn-ink);border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:10px}
+.ok{text-align:center;max-width:680px;margin:0 auto}
+.ok h2{margin:6px 0;font-family:Georgia,serif}
+.ok .card{text-align:left;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 30px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<small>SMP CQ · Tahun Ajaran Berjalan</small>
+<h1>Ekstrakurikuler</h1>
+<p>Kenali pilihan ekskul, lalu daftarkan putra/putri Anda.</p>
+</header>
+<nav role="tablist">
+<button role="tab" id="t-info" aria-selected="true" data-tab="keterangan">📋 Keterangan Ekskul</button>
+<button role="tab" id="t-daftar" aria-selected="false" data-tab="pendaftaran">✍️ Pendaftaran</button>
+</nav>
+<main>
+<section id="keterangan">
+<div class="intro">Jadwal berbeda untuk <b>Banin</b> (putra) dan <b>Banat</b> (putri). Biaya yang tertera adalah biaya per semester kecuali dinyatakan lain.</div>
+<div class="grid" id="list"></div>
+</section>
+
+<section id="pendaftaran" hidden>
+<form id="f" novalidate>
+<div class="lbl" style="margin-top:0">Data Siswa</div>
+<label for="nama">Nama lengkap siswa</label>
+<input type="text" id="nama" autocomplete="off">
+<div class="two">
+<div><label for="kelas">Kelas</label>
+<select id="kelas"><option value="">Pilih kelas</option><option>7</option><option>8</option><option>9</option></select></div>
+<div><div class="lbl">Jenis kelamin</div>
+<div class="seg"><label><input type="radio" name="jk" value="Banin"><span>Banin (putra)</span></label><label><input type="radio" name="jk" value="Banat"><span>Banat (putri)</span></label></div></div>
+</div>
+<div class="two">
+<div><label for="ortu">Nama orang tua/wali</label><input type="text" id="ortu"></div>
+<div><label for="hp">No. WhatsApp orang tua</label><input type="tel" id="hp" placeholder="08xxxxxxxxxx"></div>
+</div>
+<label class="lbl">Pilih ekskul <span style="font-weight:400;color:var(--mute)">(boleh lebih dari satu)</span></label>
+<div class="opts" id="opts"></div>
+<label for="cat">Catatan (opsional)</label>
+<textarea id="cat" rows="2"></textarea>
+<div class="err" id="err" role="alert"></div>
+<button class="btn" type="submit">Daftar Sekarang</button>
+</form>
+<div id="done" class="ok" hidden></div>
+</section>
+
+</main>
+<footer>© PIC Ekstrakurikuler SMP CQ · Pertanyaan? Hubungi PIC ekskul sekolah.</footer>
+
+<script>
+const WA={"Basket":"https://chat.whatsapp.com/IM6abHX7vA1GmXF8Nd2TOx","Robotic":"https://chat.whatsapp.com/DODuQmlnABi1XErXzjtlmZ","Taekwondo":"https://chat.whatsapp.com/CgKMCGUrd6jA2lKACfWTg4","Multimedia":"https://chat.whatsapp.com/F4bqTgWYFZhFkYspY2qWlV","Arabic Club":"https://chat.whatsapp.com/Cu5T3UL3N8CLsFvahH8QKw","Public Speaking":"https://chat.whatsapp.com/EBkOz3lPV2DLbSf7UrPQ7m","English Club":"https://chat.whatsapp.com/L8uS70r9PIyAIc2RO50XYo"};
+const E=[
+{n:"English Club",i:"🗣️",bn:"Senin 16.05–17.05",bt:"Selasa 16.05–17.05",p:"Ruang Kelas",h:"Rp500.000",s:"per semester"},
+{n:"Arabic Club",i:"📖",bn:"Rabu 16.05–17.05",bt:"Kamis 16.05–17.05",p:"Ruang Kelas",h:"Rp500.000",s:"per semester"},
+{n:"Robotic",i:"🤖",bn:"Senin 16.05–17.05",bt:"Senin 16.05–17.05",p:"Ruang Kelas",h:"Rp700.000",s:"per semester + pendaftaran Rp180.000"},
+{n:"Archery",i:"🏹",bn:"Selasa 16.05–17.05 · Jum’at 14.30–16.00",bt:"Selasa 16.05–17.05 · Jum’at 14.30–16.00",p:"Parkiran SMP",h:"Rp800.000",s:"peserta baru · peserta lama Rp750.000"},
+{n:"Public Speaking",i:"🎤",bn:"Kamis 16.05–17.05",bt:"Rabu 16.05–17.05",p:"Ruang Kelas",h:"Rp500.000",s:"per semester"},
+{n:"Multimedia",i:"🎬",bn:"Selasa 16.05–17.05",bt:"Senin 16.05–17.05",p:"Ruang Kelas",h:"Rp500.000",s:"per semester"},
+{n:"Taekwondo",i:"🥋",bn:"Kamis 16.05–17.05",bt:"Kamis 16.05–17.05",p:"Lapangan SD",h:"Rp600.000",s:"per semester"},
+{n:"Basket",i:"🏀",bn:"Kamis 16.15–17.45 · Sabtu 09.15–10.45",bt:"Jum’at 14.30–16.00 · Sabtu 07.30–09.00",p:"Lapangan SMP",h:"Rp600.000",s:"per semester"},
+{n:"Tapak Suci",i:"🥷",bn:"Kamis 16.05–17.05",bt:"Jum’at 16.05–17.05",p:"Lapangan SD",h:"Rp500.000",s:"per semester"},
+{n:"Futsal",i:"⚽",bn:"Jum’at 16.00–17.30",bt:null,p:"F2 Futsal",h:"Rp750.000",s:"per semester"},
+{n:"Koding",i:"💻",bn:"Sabtu 08.00–09.00",bt:"Sabtu 08.00–09.00",p:"Ruang Kelas",h:"Rp700.000",s:"per semester + pendaftaran Rp180.000"},
+{n:"Fun Cooking",i:"🍳",bn:"Rabu 16.05–17.05",bt:"Rabu 16.05–17.05",p:"Lapangan SD",h:"Rp900.000",s:"per semester + pendaftaran Rp30.000"}
+];
+const $=s=>document.querySelector(s);
+const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+
+// Keterangan
+const list=$("#list");
+E.forEach(e=>{
+  const c=mk("div","card");
+  c.innerHTML=`<div class="ico">${e.i}</div><h3></h3>`;
+  c.querySelector("h3").textContent=e.n;
+  const add=(k,v)=>{const r=mk("div","row");r.append(mk("b",null,k),mk("span",null,v));c.append(r)};
+  add("Banin",e.bn);add("Banat",e.bt||"Tidak tersedia");add("Tempat",e.p);
+  const p=mk("div","price",e.h);p.append(mk("span",null,e.s));c.append(p);
+  list.append(c);
+});
+
+// Opsi form
+const opts=$("#opts");
+E.forEach((e,k)=>{
+  const l=mk("label","opt");l.dataset.n=e.n;
+  const cb=mk("input");cb.type="checkbox";cb.value=e.n;cb.name="ekskul";
+  const d=mk("div");d.append(mk("span",null,e.i+" "+e.n),mk("small",null,e.h+" · "+e.s));
+  l.append(cb,d);opts.append(l);
+});
+function syncJK(){
+  const jk=(document.querySelector("input[name=jk]:checked")||{}).value;
+  opts.querySelectorAll(".opt").forEach(l=>{
+    const e=E.find(x=>x.n===l.dataset.n);const off=jk==="Banat"&&!e.bt;
+    l.classList.toggle("off",off);const cb=l.querySelector("input");cb.disabled=off;if(off)cb.checked=false;
+    l.querySelector("small").textContent=e.h+" · "+e.s+(off?" · belum tersedia untuk Banat":"");
+  });
+}
+document.querySelectorAll("input[name=jk]").forEach(r=>r.addEventListener("change",syncJK));
+
+// Tab
+function show(t){
+  ["keterangan","pendaftaran"].forEach(k=>{$("#"+k).hidden=k!==t});
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===t));
+  window.scrollTo({top:0});
+}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{history.replaceState(null,"","#"+b.dataset.tab);show(b.dataset.tab)}));
+const h0=location.hash.slice(1);show(h0==="pendaftaran"?h0:"keterangan");
+
+// URL Web App Google Apps Script (lihat PETUNJUK.md)
+const SCRIPT_URL="PASTE_URL_WEB_APP_DI_SINI";
+
+$("#f").addEventListener("submit",async ev=>{
+  ev.preventDefault();
+  const v={nama:$("#nama").value.trim(),kelas:$("#kelas").value,jk:(document.querySelector("input[name=jk]:checked")||{}).value,ortu:$("#ortu").value.trim(),hp:$("#hp").value.replace(/[\s-]/g,""),cat:$("#cat").value.trim(),ekskul:[...document.querySelectorAll("input[name=ekskul]:checked")].map(x=>x.value)};
+  const er=$("#err");
+  if(!v.nama)return er.textContent="Nama siswa wajib diisi.";
+  if(!v.kelas)return er.textContent="Pilih kelas siswa.";
+  if(!v.jk)return er.textContent="Pilih Banin atau Banat.";
+  if(!v.ortu)return er.textContent="Nama orang tua/wali wajib diisi.";
+  if(!/^(\+62|62|0)8\d{7,12}$/.test(v.hp))return er.textContent="Nomor WhatsApp tidak valid (contoh: 081234567890).";
+  if(!v.ekskul.length)return er.textContent="Pilih minimal satu ekskul.";
+  er.textContent="";
+  v.waktu=new Date().toISOString();
+  const btn=$("#f button[type=submit]");btn.disabled=true;btn.textContent="Mengirim…";
+  try{
+    if(!SCRIPT_URL.startsWith("https://"))throw new Error("URL belum diisi");
+    await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(v)});
+  }catch(e){er.textContent="Pendaftaran gagal terkirim. Periksa koneksi lalu coba lagi.";btn.disabled=false;btn.textContent="Daftar Sekarang";return}
+  btn.disabled=false;btn.textContent="Daftar Sekarang";
+  done(v);
+});
+
+function done(v){
+  $("#f").hidden=true;const d=$("#done");d.hidden=false;d.replaceChildren();
+  d.append(mk("div","ico","🎉"),mk("h2",null,"Pendaftaran selesai!"));
+  d.append(mk("p",null,"Terima kasih. Silakan bergabung ke grup WhatsApp ekskul "+v.nama+" melalui tombol di bawah ini."));
+  v.ekskul.forEach(n=>{
+    const e=E.find(x=>x.n===n);const c=mk("div","card");
+    c.append(mk("h3",null,e.i+" "+e.n));
+    const r=mk("div","row");r.append(mk("b",null,"Jadwal"),mk("span",null,(v.jk==="Banin"?e.bn:e.bt)+" · "+e.p));c.append(r);
+    if(WA[n]){const a=mk("a","btn wa","💬 Gabung Grup WhatsApp "+n);a.href=WA[n];a.target="_blank";a.rel="noopener";c.append(a)}
+    else c.append(mk("div","note","Link grup WhatsApp "+n+" belum tersedia. PIC ekskul akan menghubungi Anda melalui WhatsApp."));
+    d.append(c);
+  });
+  const b=mk("button","btn ghost","Daftarkan siswa lain");b.onclick=()=>{$("#f").reset();syncJK();$("#f").hidden=false;d.hidden=true;window.scrollTo({top:0})};d.append(b);
+  window.scrollTo({top:0});
+}
+
+</script>
+</body>
+</html>
